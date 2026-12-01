@@ -139,26 +139,4 @@ def main():
 
         except Conflict:
             logger.error(
-                "Conflict: bot đang chạy ở nơi khác với cùng token. "
-                "Hãy tắt instance cũ rồi thử lại."
-            )
-            sys.exit(1)
-
-        except NetworkError as error:
-            attempt += 1
-            if attempt > MAX_NETWORK_RETRIES:
-                logger.error("Lỗi mạng %d lần liên tiếp, dừng thử lại: %s", attempt, error)
-                sys.exit(1)
-            delay = min(MAX_RETRY_DELAY, NETWORK_RETRY_BASE * attempt)
-            logger.warning("Lỗi mạng (lần %d): %s - thử lại sau %ds", attempt, error, delay)
-            time.sleep(delay)
-            # Tạo application mới cho lần thử tiếp theo.
-            app = build_application()
-
-        except TelegramError as error:
-            logger.error("Lỗi Telegram: %s", error)
-            sys.exit(1)
-
-
-if __name__ == "__main__":
-    main()
+                "Conflict: bot đang
