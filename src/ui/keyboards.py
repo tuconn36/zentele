@@ -143,7 +143,6 @@ def _step_nav(back_label_cb, prev_cb, next_cb, number, total):
     return InlineKeyboardMarkup([[_done_button()], [back, home]])
 
 
-
 def step_keyboard(key):
     """Nút tải ứng dụng bằng emoji động, chỉ hiện ở bước 1."""
 
@@ -175,7 +174,6 @@ def step_keyboard(key):
         return InlineKeyboardMarkup(rows)
 
     return navigation
-
 
 
 def sni_keyboard():
