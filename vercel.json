@@ -1,5 +1,0 @@
-{
-  "functions": {
-    "src/api/index.py": { "includeFiles": "assets/**" }
-  }
-}
