@@ -1,3 +1,4 @@
+cat > src/bot/main.py <<'EOF'
 """Điểm khởi chạy bot 5G MATTER."""
 
 import asyncio
@@ -136,3 +137,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
