@@ -106,15 +106,16 @@ def support_keyboard():
 
 
 def device_keyboard(device):
-    """Danh sách app của một thiết bị (mỗi app một nút)."""
-    rows = [
-        [button(
+    """Danh sách app của một thiết bị (2 app mỗi hàng)."""
+    buttons = [
+        button(
             "app",
             APP_GUIDES[app_id]["name"],
             callback_data=f"step_{app_id}_1",
-        )]
+        )
         for app_id in DEVICE_APPS[device]["apps"]
     ]
+    rows = [buttons[i:i + 2] for i in range(0, len(buttons), 2)]
     rows.append([_home_button()])
     return InlineKeyboardMarkup(rows)
 
